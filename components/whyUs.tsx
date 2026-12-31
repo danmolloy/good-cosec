@@ -42,7 +42,7 @@ const reasons = [
 
 export default function WhyUs() {
   return (
-    <section id="why-us" className=" px-6 py-24 md:py-32">
+    <section id="why-us" className=" px-6 py-16 md:py-32">
       <div className="mx-auto max-w-7xl">
 
         {/* Section introduction */}
@@ -78,9 +78,9 @@ export default function WhyUs() {
                   {item.icon}
                 </div>
 
-                <span className="text-sm text-[#1D1D1D]/40">
+               {/*  <span className="text-sm text-[#1D1D1D]/40">
                   0{item.key}
-                </span>
+                </span> */}
               </div>
 
               <h3 className="text-xl md:text-2xl leading-snug tracking-tight mb-4">

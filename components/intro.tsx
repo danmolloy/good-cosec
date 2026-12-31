@@ -1,6 +1,6 @@
 export default function Intro() {
   return (
-    <section className="px-6 py-24 md:py-32">
+    <section className="px-6 py-16 md:py-32">
       <div className="mx-auto max-w-7xl grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-24 items-start">
 
         {/* Heading */}

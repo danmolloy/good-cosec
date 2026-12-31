@@ -1,3 +1,8 @@
+'use client';
+
+import { useState } from 'react';
+import { FaChevronDown } from 'react-icons/fa';
+
 const expertise = [
   {
     key: 1,
@@ -80,9 +85,22 @@ const expertise = [
   }
 ];
 
+
+
+
 export default function Expertise() {
+  const [openItems, setOpenItems] = useState<number[]>([]);
+
+  const toggleItem = (key: number) => {
+    setOpenItems(current =>
+      current.includes(key)
+        ? current.filter(item => item !== key)
+        : [...current, key]
+    );
+  };
+
   return (
-    <section id="services" className=" px-6 py-24 md:py-32">
+    <section id="services" className="px-6 py-16 md:py-32">
       <div className="mx-auto max-w-7xl">
 
         {/* Section introduction */}
@@ -110,42 +128,76 @@ export default function Expertise() {
         {/* Expertise grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 lg:gap-x-24">
 
-          {expertise.map((item) => (
-            <article
-              key={item.key}
-              className="border-t border-[#1D1D1D]/25 py-10 md:py-12"
-            >
-              <div className="flex gap-5 items-start">
+          {expertise.map((item) => {
+            const isOpen = openItems.includes(item.key);
 
-                <span className="text-sm text-green-600 font-medium pt-1">
-                  0{item.key}
-                </span>
+            return (
+              <article
+                key={item.key}
+                className="border-t border-[#1D1D1D]/25 py-10 md:py-12"
+              >
+                <div className="flex gap-5 items-start">
 
-                <div className="flex-1">
-                  <h3 className="text-2xl md:text-3xl leading-snug tracking-tight mb-5">
-                    {item.title}
-                  </h3>
+                  <span className="text-sm text-green-600 font-medium pt-1">
+                    0{item.key}
+                  </span>
 
-                  <p className="text-base leading-relaxed text-[#1D1D1D]/75 mb-7">
-                    {item.intro}
-                  </p>
+                  <div className="flex-1">
 
-                  <ul className="space-y-3">
-                    {item.list.map((service, index) => (
-                      <li
-                        key={index}
-                        className="flex items-start gap-3 text-sm md:text-base leading-relaxed text-[#1D1D1D]/80"
-                      >
-                        <span className="text-green-600 mt-0.5">—</span>
-                        {service}
-                      </li>
-                    ))}
-                  </ul>
+                    {/* Clickable heading */}
+                    <button
+                      type="button"
+                      className='cursor-pointer'
+                      onClick={() => toggleItem(item.key)}
+                      aria-expanded={isOpen}
+                      aria-controls={`expertise-${item.key}`}>
+                        <div
+                      className="w-full flex items-start justify-between gap-4 text-left group"
+                    >
+                      <h3 className="text-2xl md:text-3xl leading-snug tracking-tight group-hover:text-green-700 transition-colors">
+                        {item.title}
+                      </h3>
+
+                      <FaChevronDown
+                        className={`shrink-0 mt-2 text-sm text-green-600 transition-transform duration-300 ${
+                          isOpen ? 'rotate-180' : ''
+                        }`}
+                      />
+                    </div>
+
+                    <p className="text-base text-start leading-relaxed text-[#1D1D1D]/75 mt-5 mb-5">
+                      {item.intro}
+                    </p></button>
+
+                    {/* Expandable list */}
+                    <div
+                      id={`expertise-${item.key}`}
+                      className={`grid transition-[grid-template-rows] duration-300 ease-in-out ${
+                        isOpen ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'
+                      }`}
+                    >
+                      <div className="overflow-hidden">
+                        <ul className="space-y-3 pt-2 pb-2">
+                          {item.list.map((service, index) => (
+                            <li
+                              key={index}
+                              className="flex items-start gap-3 text-sm md:text-base leading-relaxed text-[#1D1D1D]/80"
+                            >
+                              <span className="text-green-600 mt-0.5">
+                                —
+                              </span>
+                              {service}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+
+                  </div>
                 </div>
-
-              </div>
-            </article>
-          ))}
+              </article>
+            );
+          })}
 
         </div>
 
