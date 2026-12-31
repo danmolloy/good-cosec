@@ -1,14 +1,34 @@
 @import "tailwindcss";
 
+@layer base {
+  h2 {
+    @apply text-4xl font-bold tracking-tight text-slate-900 self-center  
+  }
+
+  section {
+    @apply p-4 flex flex-col 
+  }
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
 
+@theme {
+
+  --color-custom-green-primary: #189845;
+    --color-custom-green-secondary: #f95700;
+    --color-custom-constrast: #f95700;
+
+    --color-custom-light: #E9F3EC; 
+  --color-custom-dark: #161216;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-dm-sans);
   --font-mono: var(--font-geist-mono);
 }
 
