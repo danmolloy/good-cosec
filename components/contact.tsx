@@ -43,7 +43,7 @@ export default function Contact() {
 
               <a
                 href="mailto:Hello@CommonGoodGovernance.com.au"
-                className="text-lg hover:text-[#EB5027] transition-colors"
+                className="text-lg hover:text-green-600 hover:underline transition-colors"
               >
                 Hello@CommonGoodGovernance.com.au
               </a>
@@ -188,7 +188,7 @@ export default function Contact() {
                   <button
                     disabled={props.isSubmitting}
                     type="submit"
-                    className="bg-[#EB5027] text-white font-semibold px-8 py-3 rounded-md self-start hover:bg-[#d9431d] transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+                    className="bg-green-700 hover:bg-green-800 hover:underline cursor-pointer text-white font-semibold px-8 py-3 rounded-md self-start  transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
                   >
                     {props.isSubmitting ? "Sending..." : "Send message"}
                   </button>
