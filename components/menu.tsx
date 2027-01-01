@@ -10,9 +10,9 @@ export default function Menu(props: {
   const { closeMenu } = props
 
   return (
-<div className="flex flex-col justify-evenly w-screen h-screen text-xl text-center bg-[#1D1D1D] text-[#F4F1E0] fixed top-20 right-0 z-40 pt-12 text-light pb-20">                
+<div className="flex flex-col justify-evenly w-screen h-screen text-xl text-center bg-zinc-900 text-zinc-100 fixed top-20 right-0 z-40 pt-12 text-light pb-20">                
                 {menuLinks.map(i => (
-                                  <Link onClick={() => setTimeout(() => closeMenu(), 250)} href={i.path} key={i.key} className="hover:underline mx-1 p-2  font-medium">
+                                  <Link onClick={() => setTimeout(() => closeMenu(), 250)} href={i.path} key={i.key} className=" tracking-wide transition-colors duration-500 hover:underline mx-1 p-2  font-medium">
 
                    <motion.p >{i.label}</motion.p></Link>
                 ))}

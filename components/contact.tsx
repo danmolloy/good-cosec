@@ -14,7 +14,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="bg-[#1D1D1D] text-[#f5f4ed] px-6 py-16 md:py-32 border-b-white"
+      className="bg-zinc-900 text-zinc-200 px-6 py-16 md:py-32 outline border-b border-b-zinc-500"
     >
       <div className="mx-auto max-w-7xl">
 
@@ -22,22 +22,22 @@ export default function Contact() {
 
           {/* Introduction */}
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-[#F4F1E0]/50 mb-6">
+            <p className="text-sm uppercase tracking-[0.2em] mb-6">
               Start a conversation
             </p>
 
-            <h2 className="text-4xl md:text-5xl lg:text-6xl leading-tight tracking-tight mb-8 text-green-700">
+            <h2 className="text-4xl md:text-5xl lg:text-6xl leading-tight tracking-tight mb-8 text-green-600">
               Let's talk about what matters.
             </h2>
 
-            <p className="text-lg md:text-xl leading-relaxed text-[#F4F1E0]/70 max-w-lg">
+            <p className="text-lg md:text-xl leading-relaxed  max-w-lg">
               Whether you need specialist advice, support with a
               particular challenge or simply want to explore how
               we might work together, we'd be pleased to hear from you.
             </p>
 
             <div className="mt-12 pt-8 border-t border-[#F4F1E0]/20">
-              <p className="text-sm text-[#F4F1E0]/50 mb-2">
+              <p className="text-sm  mb-2">
                 Prefer email?
               </p>
 
@@ -113,7 +113,7 @@ export default function Contact() {
                       type="text"
                       name="name"
                       autoComplete="name"
-                      className="w-full bg-white text-[#1D1D1D] rounded-md p-3 outline-none border border-transparent focus:border-[#EB5027] focus:ring-2 focus:ring-[#EB5027]/30"
+                      className="w-full bg-white  rounded-md p-3 outline-none border border-transparent focus:border-[#EB5027] focus:ring-2 focus:ring-[#EB5027]/30"
                     />
 
                     <ErrorMessage name="name">
@@ -139,7 +139,7 @@ export default function Contact() {
                       type="email"
                       name="email"
                       autoComplete="email"
-                      className="w-full bg-white text-[#1D1D1D] rounded-md p-3 outline-none border border-transparent focus:border-[#EB5027] focus:ring-2 focus:ring-[#EB5027]/30"
+                      className="w-full bg-white rounded-md p-3 outline-none border border-transparent focus:border-[#EB5027] focus:ring-2 focus:ring-[#EB5027]/30"
                     />
 
                     <ErrorMessage name="email">
@@ -166,7 +166,7 @@ export default function Contact() {
                       name="message"
                       rows="5"
                       maxLength="500"
-                      className="w-full bg-white text-[#1D1D1D] rounded-md p-3 outline-none resize-y border border-transparent focus:border-[#EB5027] focus:ring-2 focus:ring-[#EB5027]/30"
+                      className="w-full bg-white  rounded-md p-3 outline-none resize-y border border-transparent focus:border-[#EB5027] focus:ring-2 focus:ring-[#EB5027]/30"
                     />
 
                     <div className="flex justify-between mt-2">
@@ -178,7 +178,7 @@ export default function Contact() {
                         )}
                       </ErrorMessage>
 
-                      <p className="text-xs text-[#F4F1E0]/40 ml-auto">
+                      <p className="text-xs ml-auto">
                         {props.values.message.length}/500
                       </p>
                     </div>
@@ -188,7 +188,7 @@ export default function Contact() {
                   <button
                     disabled={props.isSubmitting}
                     type="submit"
-                    className="bg-green-700 hover:bg-green-800 hover:underline cursor-pointer text-white font-semibold px-8 py-3 rounded-md self-start  transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+                    className="bg-green-600 hover:bg-green-700 hover:underline cursor-pointer  font-semibold px-8 py-3 rounded-md self-start  transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
                   >
                     {props.isSubmitting ? "Sending..." : "Send message"}
                   </button>
@@ -201,7 +201,7 @@ export default function Contact() {
                         <h3 className="font-semibold mb-1">
                           Message received!
                         </h3>
-                        <p className="text-[#F4F1E0]/70">
+                        <p className="">
                           Thank you for getting in touch.
                           We'll get back to you as soon as possible.
                         </p>
@@ -213,7 +213,7 @@ export default function Contact() {
                         <h3 className="font-semibold mb-1">
                           Message failed to send.
                         </h3>
-                        <p className="text-[#F4F1E0]/70">
+                        <p className="">
                           Please try again or email us directly at{" "}
                           <a
                             href="mailto:Hello@CommonGoodGovernance.com.au"

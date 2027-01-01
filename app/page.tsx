@@ -8,7 +8,7 @@ import WhyUs from "@/components/whyUs";
 export default function Home() {
 
   return (
-    <div className=" flex flex-col font-sans bg-[#F4F0E8]">
+    <div className=" flex flex-col font-sans bg-zinc-100">
       <Hero />
       <Intro />
       <Expertise />

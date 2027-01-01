@@ -1,3 +1,4 @@
+import SectionByline from "./sectionByline";
 
 const text = [
   {
@@ -20,16 +21,14 @@ const text = [
 
 export default function About() {
   return (
-    <section id="our-story" className=" px-6 py-24 md:py-32">
+    <section id="our-story" className=" px-6 py-16 md:py-24">
       <div className="mx-auto max-w-7xl">
 
         <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-24">
 
           {/* Left column */}
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] mb-6">
-              Who we are
-            </p>
+            <SectionByline text="Who we are" />
 
             <h2 className="text-4xl md:text-5xl lg:text-6xl leading-tight tracking-tight mb-8">
               Professional expertise. A common purpose.

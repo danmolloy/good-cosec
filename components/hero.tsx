@@ -3,7 +3,7 @@ import HeroImage from '../public/hero.jpg'
 
 export default function Hero() {
   return (
-    <section id="home" className="relative min-h-screen overflow-hidden bg-[#F4F0E8]">
+    <section id="home" className="relative h-screen overflow-hidden bg-[#F4F0E8]">
 
       {/* Background image */}
       <div className="absolute inset-0 lg:left-[25%]">
@@ -17,14 +17,14 @@ export default function Hero() {
       </div>
 
       {/* Gradient fade */}
-      <div className="
-        absolute inset-0
-        bg-gradient-to-r
-        from-[#F4F0E8]
-        via-[#F4F0E8]/90
-        to-transparent
-        lg:[background:linear-gradient(90deg,#F4F0E8_0%,#F4F0E8_30%,rgba(244,240,232,0.9)_45%,transparent_80%)]
-      " />
+    <div className="
+  absolute inset-0
+  bg-gradient-to-b
+  from-zinc-100
+  via-zinc-100/90
+  to-transparent
+  lg:[background:linear-gradient(90deg,#f4f4f5_0%,#f4f4f5_30%,rgba(244,244,245,0.9)_45%,transparent_80%)]
+" />
 
       {/* Content */}
       <div className="relative z-10 
@@ -32,11 +32,11 @@ export default function Hero() {
   px-8
   lg:pl-16
   xl:pl-24
-  2xl:pl-40  max-w-7xl py-36 lg:py-24  ">
+  2xl:pl-40  max-w-7xl py-24  ">
 
         <div className="max-w-3xl text-left">
 
-          <p className="mb-6 font-semibold uppercase tracking-widest text-green-700">
+          <p className="mb-2 lg:mb-6 font-semibold uppercase tracking-widest text-green-600">
             Governance for the common good
           </p>
 
@@ -46,7 +46,7 @@ export default function Hero() {
             Better outcomes.
           </h1>
 
-          <h2 className="mt-8 max-w-xl text-xl text-[#17243A] md:text-2xl">
+          <h2 className="mt-4 lg:mt-8 max-w-xl text-xl text-[#17243A] md:text-2xl">
             Independent advisory and professional services
             for government and for-purpose organisations.
           </h2>

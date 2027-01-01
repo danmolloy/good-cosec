@@ -1,4 +1,5 @@
 import { FaCog, FaShapes, FaBalanceScale, FaAward, FaHandshake, FaChartLine } from "react-icons/fa";
+import SectionByline from "./sectionByline";
 
 
 const reasons = [
@@ -42,15 +43,13 @@ const reasons = [
 
 export default function WhyUs() {
   return (
-    <section id="why-us" className=" px-6 py-16 md:py-32">
+    <section id="why-us" className=" px-6 py-16 md:py-24 bg-zinc-50">
       <div className="mx-auto max-w-7xl">
 
         {/* Section introduction */}
         <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-24 mb-20">
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] mb-6">
-              Why Common Good
-            </p>
+            <SectionByline text="Why Common Good" />
             <h2 className="text-4xl md:text-5xl lg:text-6xl leading-tight tracking-tight">
               A different kind of advisory partner.
             </h2>

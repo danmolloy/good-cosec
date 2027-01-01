@@ -11,7 +11,7 @@ const currentYear = new Date().getFullYear();
 
 export default function Footer() {
   return (
-    <footer className="bg-[#1D1D1D] text-[#F4F1E0] px-6 pt-36 pb-8">
+    <footer className="bg-zinc-900 text-zinc-300 px-6 pt-36 pb-8">
 
       <div className="mx-auto max-w-7xl">
 
@@ -24,7 +24,7 @@ export default function Footer() {
               Common Good Governance
             </h2>
 
-            <p className="text-[#F4F1E0]/65 leading-relaxed max-w-sm">
+            <p className=" leading-relaxed max-w-sm">
               Practical advice. Stronger governance.
               Better outcomes for the organisations that serve our communities.
             </p>
@@ -32,7 +32,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-[#F4F1E0]/50 mb-5">
+            <p className="text-sm uppercase tracking-[0.2em]  mb-5">
               Get in touch
             </p>
 
@@ -40,7 +40,7 @@ export default function Footer() {
 
               <a
                 href="mailto:Hello@CommonGoodGovernance.com.au"
-                className="flex items-center gap-3 hover:text-[#EB5027] transition-colors"
+                className="flex items-center gap-3 hover:text-green-700 hover:underline transition-colors"
               >
                 <MdOutlineEmail size={20} />
                 <span>Hello@CommonGoodGovernance.com.au</span>
@@ -50,13 +50,13 @@ export default function Footer() {
                 href="#"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 hover:text-[#EB5027] transition-colors"
+                className="flex items-center gap-3 hover:text-green-700 hover:underline transition-colors"
               >
                 <FaLinkedinIn size={19} />
                 <span>LinkedIn</span>
               </a>
 
-              <p className="text-[#F4F1E0]/65">
+              <p className="">
                 Brisbane, Australia
               </p>
 
@@ -65,11 +65,11 @@ export default function Footer() {
 
           {/* Company details */}
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-[#F4F1E0]/50 mb-5">
+            <p className="text-sm uppercase tracking-[0.2em]  mb-5">
               Company details
             </p>
 
-            <p className="text-[#F4F1E0]/65 leading-relaxed">
+            <p className=" leading-relaxed">
               Thalassia Pty Ltd<br />
               ABN 85 688 857 034<br />
               Trading as Common Good Governance
@@ -79,9 +79,9 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-[#F4F1E0]/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-8">
+        <div className="border-t text-zinc-600 border-zinc-600 pt-8 flex flex-col md:flex-row justify-between items-center gap-8">
 
-          <p className="text-sm text-[#F4F1E0]/50">
+          <p className="text-sm ">
             © {currentYear} Common Good Governance.
             All rights reserved.
           </p>

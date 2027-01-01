@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { FaChevronDown } from 'react-icons/fa';
+import SectionByline from './sectionByline';
 
 const expertise = [
   {
@@ -100,16 +101,14 @@ export default function Expertise() {
   };
 
   return (
-    <section id="services" className="px-6 py-16 md:py-32">
+    <section id="services" className="px-6 py-16 md:py-24">
       <div className="mx-auto max-w-7xl">
 
         {/* Section introduction */}
         <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-24 mb-20">
 
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] mb-6">
-              What we do
-            </p>
+            <SectionByline text='What we do' />
             <h2 className="text-4xl md:text-5xl lg:text-6xl leading-tight tracking-tight">
               Our expertise
             </h2>
@@ -159,7 +158,7 @@ export default function Expertise() {
                       </h3>
 
                       <FaChevronDown
-                        className={`shrink-0 mt-2 text-sm text-green-600 transition-transform duration-300 ${
+                        className={`shrink-0 mt-2 text-sm text-green-600 transition-transform duration-700 delay-200 ease-in-out ${
                           isOpen ? 'rotate-180' : ''
                         }`}
                       />
@@ -172,7 +171,7 @@ export default function Expertise() {
                     {/* Expandable list */}
                     <div
                       id={`expertise-${item.key}`}
-                      className={`grid transition-[grid-template-rows] duration-300 ease-in-out ${
+                      className={`grid transition-[grid-template-rows] duration-700 ease-out ${
                         isOpen ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'
                       }`}
                     >

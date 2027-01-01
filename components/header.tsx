@@ -1,8 +1,10 @@
+'use client'
 
 import Image from "next/image";
 import CggLogo from "../public/cgg-logo.webp";
 import Link from "next/link";
 import MenuIcon from "./menuIcon";
+import { useEffect, useState } from "react";
 
 export const menuLinks = [
   { label: "Home", path: "/", key: 0 },
@@ -13,8 +15,31 @@ export const menuLinks = [
 ];
 
 export default function Header() {
+  const [activeSection, setActiveSection] = useState("");
+
+  useEffect(() => {
+    const sections = document.querySelectorAll("section[id]");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id);
+          }
+        });
+      },
+      {
+        rootMargin: "-20% 0px -70% 0px",
+      }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <header className="fixed top-0 left-0 z-50 w-full bg-[#F4F0E8]/85 backdrop-blur-sm border-b border-[#1D1D1D]/10">
+    <header className="fixed top-0 left-0 z-50 w-full bg-white/85 backdrop-blur-sm border-b border-[#1D1D1D]/10">
 
       <div className="mx-auto max-w-7xl px-6 h-20 flex items-center justify-between">
 
@@ -35,15 +60,23 @@ export default function Header() {
           aria-label="Main navigation"
           className="hidden lg:flex items-center gap-8"
         >
-          {menuLinks.map((item) => (
-            <Link
-              key={item.key}
-              href={item.path}
-              className="text-sm font-medium text-[#1D1D1D]/80 hover:text-[#EB5027] transition-colors"
-            >
-              {item.label}
-            </Link>
-          ))}
+          {menuLinks.map((item) => {
+            const sectionId = item.path.split("#")[1];
+
+            return (
+              <Link
+                key={item.key}
+                href={item.path}
+                className={`text-sm tracking-wide transition-colors duration-500 hover:underline ${
+                  activeSection === sectionId
+                    ? "text-green-600"
+                    : "text-[#1D1D1D]/80 "
+                }`}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
 
         {/* Mobile navigation */}
