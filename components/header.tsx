@@ -64,6 +64,7 @@ export default function Header() {
             const sectionId = item.path.split("#")[1];
 
             return (
+              
               <Link
                 key={item.key}
                 href={item.path}

@@ -6,11 +6,11 @@ export default function Hero() {
     <section id="home" className="relative h-screen overflow-hidden bg-[#F4F0E8]">
 
       {/* Background image */}
-      <div className="absolute inset-0 lg:left-[25%]">
+      <div className="absolute inset-0 lg:left-[50%] w-screen lg:w-[50vw] top-[25%] lg:top-0">
         <Image
           src={HeroImage}
-          alt="Brisbane skyline"
-          fill
+          alt="Charity work"
+         fill
           preload={true}
           className="object-cover object-center"
         />
@@ -21,9 +21,9 @@ export default function Hero() {
   absolute inset-0
   bg-gradient-to-b
   from-zinc-100
-  via-zinc-100/90
+  via-zinc-100
   to-transparent
-  lg:[background:linear-gradient(90deg,#f4f4f5_0%,#f4f4f5_30%,rgba(244,244,245,0.9)_45%,transparent_80%)]
+  lg:[background:linear-gradient(90deg,#f4f4f5_0%,#f4f4f5_48%,rgba(244,244,245,0.95)_50%,rgba(244,244,245,0.75)_55%,rgba(244,244,245,0.3)_70%,transparent_85%)]
 " />
 
       {/* Content */}
@@ -40,7 +40,7 @@ export default function Hero() {
             Governance for the common good
           </p>
 
-          <h1 className="text-5xl font-semibold tracking-tight text-[#17243A] md:text-7xl">
+          <h1 className="text-5xl font-title font-semibold tracking-tight text-[#17243A] md:text-7xl">
             Good governance.
             <br />
             Better outcomes.

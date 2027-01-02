@@ -1,4 +1,6 @@
 import SectionByline from "./sectionByline";
+import ContactImage from "../public/contact.jpg"
+import Image from "next/image";
 
 const text = [
   {
@@ -27,16 +29,19 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-24">
 
           {/* Left column */}
-          <div>
+          <div className="">
             <SectionByline text="Who we are" />
 
             <h2 className="text-4xl md:text-5xl lg:text-6xl leading-tight tracking-tight mb-8">
               Professional expertise. A common purpose.
             </h2>
 
-            <p className="text-lg md:text-xl leading-relaxed">
+            {/* <p className="text-lg md:text-xl leading-relaxed">
               Helping organisations do good work, well.
-            </p>
+            </p> */}
+            <div className="mt-12 self-center">
+              <Image src={ContactImage}  alt="Friendly faces" width={290} height={390}/>
+            </div>
           </div>
 
           {/* Right column */}
